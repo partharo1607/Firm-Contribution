@@ -1,0 +1,66 @@
+# ---- Azure OpenAI (Azure AI Foundry) ----
+# Endpoint and key: Foundry portal -> your Azure OpenAI resource -> "Keys and Endpoint"
+# (or the deployment's details page). Looks like https://<resource-name>.openai.azure.com/
+AZURE_OPENAI_ENDPOINT=https://agarg5-agent-resource.services.ai.azure.com/
+AZURE_OPENAI_API_KEY=67m6D0nY43R7C6InlJtWrxlgyz40Ur7ZSvX1o76k8XbCBWG4bMQ5JQQJ99BIACYeBjFXJ3w3AAAAACOGbwsd
+AZURE_OPENAI_API_VERSION=2024-10-21
+
+
+
+
+
+
+
+
+# Chat model DEPLOYMENT name (what you named it in Foundry, e.g. gpt-4o / gpt-4.1)
+AZURE_OPENAI_DEPLOYMENT=gpt-4.1-mini
+
+
+
+
+# Embedding model DEPLOYMENT name (e.g. text-embedding-3-small).
+# Optional - leave blank and the app falls back to the chat model only (more calls, slower).
+AZURE_OPENAI_EMBEDDING_DEPLOYMENT=text-embedding-ada-002
+
+
+
+
+# 0 for consistent output. Leave BLANK for reasoning models (o-series / gpt-5) that reject temperature.
+AZURE_OPENAI_TEMPERATURE=0
+
+
+
+
+# all = drop candidates missing ANY must-have skill (default) | any = drop only if they have NONE
+MUST_HAVE_RULE=all
+
+
+
+
+# Credit multiplier for a RELATED skill match (e.g. Azure AI Foundry for "Agentic AI") vs a direct one.
+# 1.0 = same credit as a direct match
+RELATED_MATCH_FACTOR=0.8
+
+
+
+
+# Near misses: candidates missing at most this many must-haves (while matching at least one)
+NEAR_MISS_MAX_MISSING=1
+
+TENANT_ID=
+CLIENT_ID=
+CLIENT_SECRET=
+SHAREPOINT_DRIVE_ID=
+# Local folder that syncs to SharePoint, relative to this project or absolute.
+# Example: data/CandidateRepo
+CANDIDATE_REPO_PATH="C:/Users/sarthasrivastava/Deloitte (O365D)/Agents L&D - Agents LnD/CandidateRepository"
+SHAREPOINT_ROOT_FOLDER=CandidateRepo
+
+# SMTP email delivery (configure with your organization's approved SMTP relay).
+SMTP_HOST=appmail.atrema.deloitte.com
+SMTP_PORT=25
+SMTP_USERNAME=
+SMTP_PASSWORD=
+SMTP_FROM=sarthasrivastava@deloitte.com
+SMTP_STARTTLS=true
+SMTP_USE_SSL=false
